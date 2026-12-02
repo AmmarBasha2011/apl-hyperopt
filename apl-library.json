@@ -1,0 +1,20 @@
+{
+  "name": "hyperopt",
+  "package": "hyperopt",
+  "version": "1.0.0",
+  "title": "مكتبة hyperopt — تحسين المعاملات الفائقة للغة APL",
+  "description": "تحسين المعاملات الفائقة. كلمات عربية للغة APL تلف حزمة hyperopt.",
+  "entry": "hyperopt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hyperopt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hyperopt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hyperopt"
+}
